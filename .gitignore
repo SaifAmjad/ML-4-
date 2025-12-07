@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# NLTK data (optional, usually large)
+nltk_data/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Jupyter notebooks checkpoints (if any)
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.bak
